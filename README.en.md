@@ -221,6 +221,6 @@ Not every intermediate histogram, energy map or clipping ratio is returned. Conv
 
 ## License
 
-The in-app EULA permits personal, educational and non-commercial use. Distribution without permission, redistribution of modified versions, commercial use, paid services and resale are restricted. The full agreement appears in the app and in [LICENSE.md](LICENSE.md).
+Individuals may run the unmodified software free of charge for their own private, non-commercial purposes. Private, non-commercial source code review and analysis by an individual are free. All professional, group and commercial use, including work by freelancers and sole proprietors, requires a paid agreement in advance. Reverse engineering, disassembly, decompilation and deobfuscation are prohibited even with a paid license. Unauthorized distribution or resale and distribution of modified copies are prohibited. The full agreement appears in the app and in [LICENSE.md](LICENSE.md).
 
 Copyright © 2026 Velvitty (Yeony). All rights reserved.
