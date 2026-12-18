@@ -306,11 +306,6 @@ body{min-height:100vh;background:#0A0A0F;font-family:&#x27;Noto Sans KR&#x27;,&#
     if (!ready && page?.body && page.URL !== 'about:blank') showPageBehindGlass(page, true);
   });
   loadSavedBackdrop().catch(() => {});
-  window.addEventListener('offline', showOffline);
-  if (navigator.onLine === false) {
-    showOffline();
-    return;
-  }
 
   if (source) {
     document.addEventListener('DOMContentLoaded', connectFrame, {once: true});
